@@ -53,8 +53,6 @@ Download and install the latest and greatest distro bits. When prompted for the 
 
 ```bash
 $ sudo apt-get update
-[sudo] password for robot: maker
-
 $ sudo apt-get upgrade
 $ sudo apt-get dist-upgrade
 
