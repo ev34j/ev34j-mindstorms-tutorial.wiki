@@ -1,4 +1,4 @@
-These steps summarize [these instructions](http://www.ev3dev.org/docs/getting-started/):
+These steps summarize [these instructions](http://www.ev3dev.org/docs/getting-started/).
 
 ## Download the latest ev3dev image file
 
