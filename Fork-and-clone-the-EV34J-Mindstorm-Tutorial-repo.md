@@ -2,11 +2,11 @@
 If you do not already have a [Github](https://github.com) account, 
 go to Github and [sign up for one](https://github.com/join).
 
-## Fork the Mindstorm Tutorial repo
+## Fork the EV34J Mindstorm Tutorial repo
 Go to the [Mindstorm Tutorial repo](https://github.com/ev3dev-lang-java/mindstorm-tutorial) and click on the 
 Fork button in the uppoer right hand corner. This will create a copy of the repo in your Github account.
 
-## Clone your forked Mindstorm Tutorial repo to your Mac
+## Clone your forkedrepo to your Mac
 
 * Go to your [GitHub home](https://github.com) and click on your newly forked Mindstorm Tutorial repo.
 
