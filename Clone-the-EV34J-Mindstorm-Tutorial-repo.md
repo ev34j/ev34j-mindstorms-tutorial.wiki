@@ -1,6 +1,6 @@
 ## Clone the Mindstorm Tutorial repo to your Mac
 
-* Open a Terminal window and clone the repo with:
+Open a Terminal window and clone the repo with:
 
 ```bash
 $ mkdir git
