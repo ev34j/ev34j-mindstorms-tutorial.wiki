@@ -1,6 +1,6 @@
-## Login to the EV3 with the *ssh* command
+## Login to the EV3
 
-Now log into **ev3dev** as the user **robot** (using the password **maker**) with ssh:
+Now log into **ev3dev** as the user **robot** (using the password **maker**) with the *ssh* command:
 
 ```bash
 $ ssh robot@ev3dev
