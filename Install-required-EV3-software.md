@@ -32,9 +32,15 @@ What do you want to do about modified configuration file kernel-img.conf?
 You should use the arrow keys to choose the **install the package maintainer's version** option
 and then tab to **OK** and hit return.
 
-
-## Install java
+Upon completion, verify the distro version:
 
 ```bash
-$ sudo apt-get install oracle-java7-jdk
+$ robot@ev3dev:~$ uname -a
+Linux ev3dev 3.16.7-ckt21-9-ev3dev-ev3 #1 PREEMPT Tue Dec 15 15:16:17 CST 2015 armv5tejl GNU/Linux
+```
+
+## Install Java7
+
+```bash
+$ sudo apt-get install default-jre
 ```
