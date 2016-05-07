@@ -11,9 +11,7 @@ mode, then get the smaller dongle. If you want Wi-Fi support in both modes, then
 Please note: the [NETGEAR G54/N150] (http://www.amazon.com/dp/B004VDR37K/ref=twister_B00F4PTSKY) 
 does not work with either mode.
 
-Insert a Wi-Fi dongle in the EV3. Navigate to **Wireless and Networks** in Brickman and then click on **Wi-Fi**.
-You will be able to determine at this point if the Wi-Fi dongle is supported by ev3dev. If it is, you will see the option
-select **Powered** and then **Start Scan**.  You should choose an SID and enter your password. 
+Insert a Wi-Fi dongle in the EV3. Navigate to **Wireless and Networks** in Brickman and then click on **Wi-Fi**, **Powered** and then **Start Scan**.  Choose an SID, click on **Connect** and enter your password
 
 ## Verify hostname is found with the *ping* command
 
@@ -34,14 +32,12 @@ You can terminate the ping command with Control-C.
 The output indicates that your Mac sees the host **ev3dev** at IP 192.168.1.230.
 It is okay if you get a different IP address. 
 
-If you see this output:
+If you see an *Unknown host* error message, try rebooting your Mac and/or your EV3.
 
 ```bash
 $ ping ev3dev
 ping: cannot resolve ev3dev: Unknown host
 ```
-
-try rebooting your Mac and/or your EV3.
 
 ## Login to the EV3 with the *ssh* command
 
@@ -53,14 +49,17 @@ $ ssh robot@ev3dev
 
 ## Update the ev3dev software
 
-Download and install the latest and greatest distro bits with:
+Download and install the latest and greatest distro bits. When prompted for the *sudo* password, user **maker**.
 
 ```bash
 $ sudo apt-get update
+[sudo] password for robot: maker
+
 $ sudo apt-get upgrade
 $ sudo apt-get dist-upgrade
 
 $ # Reboot the EV3
 $ sudo /sbin/shutdown --reboot now
 ```
+
 
