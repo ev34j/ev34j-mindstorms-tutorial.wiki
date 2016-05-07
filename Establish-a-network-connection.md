@@ -39,25 +39,3 @@ $ ping ev3dev
 ping: cannot resolve ev3dev: Unknown host
 ```
 
-## Login to the EV3 with the *ssh* command
-
-Now log into **ev3dev** as the user **robot** (using the password **maker**) with ssh:
-
-```bash
-$ ssh robot@ev3dev
-```
-
-## Update the ev3dev software
-
-Download and install the latest and greatest distro bits. When prompted for the *sudo* password, user **maker**.
-
-```bash
-$ sudo apt-get update
-$ sudo apt-get upgrade
-$ sudo apt-get dist-upgrade
-
-$ # Reboot the EV3
-$ sudo /sbin/shutdown --reboot now
-```
-
-
