@@ -27,7 +27,7 @@ You can install [git](https://en.wikipedia.org/wiki/Git_\(software\)) in either 
 $ brew install git
 ```
 
-* With the [git installer]((https://git-scm.com)).
+* With the [git installer](https://git-scm.com).
 
 ## sshpass
   Install sshpass using [these instructions](https://gist.github.com/arunoda/7790979).
