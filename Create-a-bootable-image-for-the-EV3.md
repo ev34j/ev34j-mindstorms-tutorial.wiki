@@ -11,7 +11,7 @@ you will have a **ev3-ev3dev-jessie-2015-12-30.img** file in your download folde
 ## Copy the image to an SD card
   
 You can do this from the [command line](http://www.ev3dev.org/docs/tutorials/writing-sd-card-image-osx-command-line/)
-or using a GUI tool like [Apple Pi Baker](http://www.tweaking4all.com/hardware/raspberry-pi/macosx-apple-pi-baker/).
+or using a GUI tool like [ApplePi-Baker](http://www.tweaking4all.com/hardware/raspberry-pi/macosx-apple-pi-baker/).
 
 ## Boot the EV3 with the ev3dev SD card
 
