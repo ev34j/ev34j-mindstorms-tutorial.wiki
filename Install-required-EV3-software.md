@@ -1,6 +1,10 @@
 ## Login to the EV3
 
-Now login to the **ev3dev** host as the user **robot** (using the password **maker**) with the *ssh* command:
+The default hostname of the EV3 is **ev3dev**.  You will want to 
+[change the hostname](http://www.cyberciti.biz/faq/debian-change-hostname-permanently/) if you 
+are working with multiple EV3s. 
+
+Login to **ev3dev** as the user **robot** (using the password **maker**) with the *ssh* command:
 
 ```bash
 $ ssh robot@ev3dev
