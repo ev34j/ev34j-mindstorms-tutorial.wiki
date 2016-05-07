@@ -12,7 +12,7 @@ $ ssh robot@ev3dev
 
 ## Update the operating system
 
-Download and install the latest and greatest distro bits. When prompted for the *sudo* password, user **maker**. This step can take over an hour to complete, so plan accordingly.
+Download and install the latest and greatest distro bits. When prompted for the *sudo* password, user **maker**. Warning: this step can take over an hour to complete.
 
 ```bash
 $ sudo apt-get update
