@@ -23,6 +23,15 @@ $ # Reboot the EV3
 $ sudo /sbin/shutdown --reboot now
 ```
 
+During the *dist-upgrade* process you will be asked:
+
+```
+What do you want to do about modified configuration file kernel-img.conf?
+```
+
+You should choose the *install the package maintainer's version* option.
+
+
 ## Install java
 
 ```bash
