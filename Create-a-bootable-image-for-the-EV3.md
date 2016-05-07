@@ -1,4 +1,4 @@
-For more detail you can refer to [ev3dev instructions](http://www.ev3dev.org/docs/getting-started/).
+Refer to the [ev3dev instructions](http://www.ev3dev.org/docs/getting-started/) for more details.
 
 ## Download the latest ev3dev image file
 
