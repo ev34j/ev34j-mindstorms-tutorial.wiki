@@ -1,4 +1,4 @@
-## Clone the Mindstorm Tutorial repo to your Mac
+## Clone the EV34J Mindstorm Tutorial repo to your Mac
 
 Open a Terminal window and clone the repo with:
 
