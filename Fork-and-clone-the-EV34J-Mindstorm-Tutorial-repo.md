@@ -12,7 +12,9 @@ Fork button in the uppoer right hand corner. This will create a copy of the repo
 
 * Copy the [HTTPS URL](https://help.github.com/articles/which-remote-url-should-i-use/) into your copy/paste buffer.
 
-* Open a Terminal window and, using the URL you just copied as the **git clone** argument, clone the repo with:
+* Open a Terminal window and, using the 
+[HTTPS URL](https://help.github.com/articles/which-remote-url-should-i-use/)
+you just copied as the **git clone** argument, clone the repo with:
 
 ```bash
 $ mkdir git
