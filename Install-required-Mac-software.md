@@ -18,18 +18,41 @@ the latest version installed. You can also get the command line tools from the
 Download and install the [Community edition of the IntelliJ IDE]((https://www.jetbrains.com/idea/)). You can
 also use the Ultimate edition if you already have that version installed.
 
-## git 
-You can install [git](https://en.wikipedia.org/wiki/Git_\(software\)) in either of two ways:
+## Install brew
 
-* With [brew](http://brew.sh) using: 
+Brew is a fantastic package manager for OSX. It makes installing and updating 
+programs on your Mac really easy.
+
+Install **brew** as described [here](http://brew.sh).
+
+```bash
+$ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+
+You should periodically update everything you installed with brew with:
+
+```bash
+$ brew update
+$ brew upgrade
+```
+
+## Install git 
+
+Install [git](https://en.wikipedia.org/wiki/Git_\(software\)) with:
 
 ``` bash
 $ brew install git
 ```
 
-* With the [git installer](https://git-scm.com).
+## Install maven 
 
-## sshpass
+Install [maven](https://maven.apache.org) with:
+
+``` bash
+$ brew install maven
+```
+
+## Install sshpass
   Install sshpass using [these instructions](https://gist.github.com/arunoda/7790979).
 Using sshpass is ordinarily a bad idea because it exposes passwords. But in this case,
 the EV3 password is not sensitive and sshpass is easier to deal with than 
