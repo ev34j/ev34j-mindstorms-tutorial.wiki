@@ -35,8 +35,8 @@ and then tab to **OK** and hit return.
 Upon completion, verify the distro version:
 
 ```bash
-robot@ev3dev:~$ uname -a
-Linux ev3dev 3.16.7-ckt21-9-ev3dev-ev3 #1 PREEMPT Tue Dec 15 15:16:17 CST 2015 armv5tejl GNU/Linux
+robot@ev3dev:~$ uname -ar
+Linux ev3dev 4.4.9-11-ev3dev-ev3 #1 PREEMPT Sun May 8 00:58:56 CDT 2016 armv5tejl GNU/Linux
 ```
 
 ## Install Java7
