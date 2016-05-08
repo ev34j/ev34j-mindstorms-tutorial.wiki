@@ -18,10 +18,10 @@ the latest version installed. You can also get the command line tools from the
 Download and install the [Community edition of the IntelliJ IDE]((https://www.jetbrains.com/idea/)). You can
 also use the Ultimate edition if you already have that version installed.
 
-## Install brew
+## Homebrew
 
-Brew is a fantastic package manager for OSX. It makes installing and updating 
-programs on your Mac really easy.
+Homebrew is a fantastic package manager for OSX. It makes installing and updating 
+programs on your Mac very easy.
 
 Install **brew** as described [here](http://brew.sh).
 
@@ -36,7 +36,7 @@ $ brew update
 $ brew upgrade
 ```
 
-## Install git 
+## Git 
 
 Install [git](https://en.wikipedia.org/wiki/Git_\(software\)) with:
 
@@ -44,7 +44,7 @@ Install [git](https://en.wikipedia.org/wiki/Git_\(software\)) with:
 $ brew install git
 ```
 
-## Install maven 
+## Maven 
 
 Install [maven](https://maven.apache.org) with:
 
@@ -59,3 +59,7 @@ the EV3 password is not sensitive and sshpass is easier to deal with than
 [ssh-keygen](https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys--2).
 If you are comfortable using ssh-keygen, you can forgo installing sshpass and remove 
 the sshpass command prefix from the [Makefile](https://github.com/ev3dev-lang-java/mindstorm-tutorial/blob/master/Makefile).
+
+``` bash
+$ brew install https://raw.githubusercontent.com/kadwanev/bigboybrew/master/Library/Formula/sshpass.rb
+```
