@@ -52,8 +52,10 @@ Install [maven](https://maven.apache.org) with:
 $ brew install maven
 ```
 
-## Install sshpass
-  Install sshpass using [these instructions](https://gist.github.com/arunoda/7790979).
+## Sshpass
+
+Install [sshpass](http://linux.die.net/man/1/sshpass) 
+as described [here](https://gist.github.com/arunoda/7790979).
 Using sshpass is ordinarily a bad idea because it exposes passwords. But in this case,
 the EV3 password is not sensitive and sshpass is easier to deal with than 
 [ssh-keygen](https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys--2).
