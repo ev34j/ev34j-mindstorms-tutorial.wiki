@@ -1,7 +1,7 @@
 ## Login to the EV3
 
-The default hostname of the EV3 is **ev3dev**.  You will want to 
-[change the hostname](http://www.cyberciti.biz/faq/debian-change-hostname-permanently/) if you 
+The default hostname of the EV3 is **ev3dev**.  You 
+[change your hostname](http://www.cyberciti.biz/faq/debian-change-hostname-permanently/) if you 
 are working with multiple EV3s. 
 
 Login to **ev3dev** as the user **robot** (using the password **maker**) with the *ssh* command:
