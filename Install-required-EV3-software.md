@@ -33,7 +33,26 @@ What do you want to do about modified configuration file kernel-img.conf?
 You should use the arrow keys to choose the **install the package maintainer's version** option
 and then tab to **OK** and hit return.
 
-Upon completion, verify the distro version:
+You also might see a warning about **linux-image-ev3dev-ev3** being kept back:
+
+```bash
+robot@ev3dev:~$ sudo apt-get upgrade
+Reading package lists... Done
+Building dependency tree       
+Reading state information... Done
+Calculating upgrade... Done
+The following packages have been kept back:
+  linux-image-ev3dev-ev3
+```
+
+If so, trigger an install with:
+
+```bash
+robot@ev3dev:~$ sudo apt-get install linux-image-ev3dev-ev3
+```
+
+
+Upon completion of the above commands, verify the distro version:
 
 ```bash
 robot@ev3dev:~$ uname -ar
