@@ -45,7 +45,7 @@ The following packages have been kept back:
   linux-image-ev3dev-ev3
 ```
 
-If so, trigger an install with:
+If so, perform a **linux-image-ev3dev-ev3** install with:
 
 ```bash
 robot@ev3dev:~$ sudo apt-get install linux-image-ev3dev-ev3
