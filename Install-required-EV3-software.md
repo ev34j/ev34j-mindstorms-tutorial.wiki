@@ -1,8 +1,8 @@
 ## Login to the EV3
 
-The default hostname of the EV3 is **ev3dev**.  You 
+The default hostname of the EV3 is **ev3dev**.  You should
 [change your hostname](http://www.cyberciti.biz/faq/debian-change-hostname-permanently/) if you 
-are working with multiple EV3s. 
+are installing the ev3dev distro on multiple devices. 
 
 Login to **ev3dev** as the user **robot** (using the password **maker**) with the 
 [ssh](https://wiki.debian.org/SSH) command:
@@ -30,7 +30,7 @@ During the *dist-upgrade* process you might be asked:
 What do you want to do about modified configuration file kernel-img.conf?
 ```
 
-You should use the arrow keys to choose the **install the package maintainer's version** option
+Use the arrow keys to choose the **install the package maintainer's version** option
 and then tab to **OK** and hit return.
 
 Upon completion of the above commands, verify the distro version:
