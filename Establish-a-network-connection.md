@@ -32,7 +32,7 @@ You can terminate the ping command with Control-C.
 The output indicates that your Mac sees the host **ev3dev** at IP 192.168.1.230.
 It is okay if you get a different IP address. 
 
-If you see an *Unknown host* error message, try rebooting your Mac and/or your EV3.
+If you see an *Unknown host* error message, turn off Wi-Fi on your Mac and then turn it back on.
 
 ```bash
 $ ping ev3dev
