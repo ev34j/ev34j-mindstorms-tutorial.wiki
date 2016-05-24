@@ -15,7 +15,8 @@ the latest version installed. You can also get the command line tools from the
 [Apple developer website](https://developer.apple.com/downloads/index.action).
 
 ## IntelliJ IDE
-Download and install the [Community edition of the IntelliJ IDE]((https://www.jetbrains.com/idea/)). You can
+Download and install the 
+[Community edition of the IntelliJ IDE](https://www.jetbrains.com/idea/). You can
 also use the Ultimate edition if you already have that version installed.
 
 ## Homebrew
