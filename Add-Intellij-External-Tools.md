@@ -1,4 +1,4 @@
-## Add Intellij External Tools
+## Add External Tools to build, copy, run and debug programs
 
 1) Open the IntelliJ Preferences panel and click on Tools --> External Tools
 ![](https://dl.dropboxusercontent.com/u/481551/ev34j-mindstorm-tutorial/open-preferences.png)
@@ -45,5 +45,5 @@ Check all the boxes and enter these values:
 
 ![](https://dl.dropboxusercontent.com/u/481551/ev34j-mindstorm-tutorial/debug-program.png)
 
-The final setup should look like:
+After adding all the External Tools, the final setup should look like this:
 ![](https://dl.dropboxusercontent.com/u/481551/ev34j-mindstorm-tutorial/external-tools.png)
