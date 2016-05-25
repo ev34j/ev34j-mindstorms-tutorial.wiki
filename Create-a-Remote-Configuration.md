@@ -6,6 +6,6 @@
 
 3. Set the **Name** of the configuration to "Debug on EV3"
 
-4. Set the **Host** value to ev3dev (hostname of the EV3)
+4. Set the **Host** value to ev3dev (EV3 hostname)
 
 ![](https://dl.dropboxusercontent.com/u/481551/ev34j-mindstorm-tutorial/debug-configuration.png)
