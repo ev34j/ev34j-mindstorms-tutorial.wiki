@@ -4,7 +4,7 @@
 
 2. Click on **+** and add a **Remote** configuration.
 
-3. Set the **Name** of the configuration to "Debug on EV3"
+3. Set the **Name** of the configuration to "*Debug on EV3*"
 
 4. Set the **Host** value to ev3dev (EV3 hostname)
 
