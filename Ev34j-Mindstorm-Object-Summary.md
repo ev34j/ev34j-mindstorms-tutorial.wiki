@@ -36,5 +36,5 @@
 * [NxtV2ColorSensor](http://ev34j.github.io/ev34j/index.html?com/ev34j/mindstorm/sensor/NxtV2ColorSensor.html)
 
 ### Time
-* [Timer](http://ev34j.github.io/ev34j/index.html?com/ev34j/mindstorm/utils/Timer.html)
-* [Wait](http://ev34j.github.io/ev34j/index.html?com/ev34j/mindstorm/utils/Wait.html)
+* [Timer](http://ev34j.github.io/ev34j/index.html?com/ev34j/mindstorm/time/Timer.html)
+* [Wait](http://ev34j.github.io/ev34j/index.html?com/ev34j/mindstorm/time/Wait.html)
