@@ -45,5 +45,5 @@ Check all the boxes and enter these values:
 
 ![](https://dl.dropboxusercontent.com/u/481551/ev34j-mindstorm-tutorial/debug-program.png)
 
-After adding all the External Tools, the final setup should look like this:
+After adding all the External Tools, the configuration should look like this:
 ![](https://dl.dropboxusercontent.com/u/481551/ev34j-mindstorm-tutorial/external-tools.png)
