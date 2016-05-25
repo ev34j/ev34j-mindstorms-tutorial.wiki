@@ -44,3 +44,6 @@ Check all the boxes and enter these values:
 | **Working directory**  | $ProjectFileDir$      |
 
 ![](https://dl.dropboxusercontent.com/u/481551/ev34j-mindstorm-tutorial/debug-program.png)
+
+The final setup should look like:
+![](https://dl.dropboxusercontent.com/u/481551/ev34j-mindstorm-tutorial/external-tools.png)
