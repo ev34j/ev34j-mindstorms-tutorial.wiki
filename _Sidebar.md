@@ -4,11 +4,11 @@
 * [[Establish a network connection]]
 * [[Install required EV3 software]]
 
-### Class Hierarchy
-* [[Ev34j Mindstorm Object Summary]]
-* [Javadocs](http://docs.ev34j.com)
-
 ### IntelliJ Setup
 * [[Add External Tools]]
 * [[Add Toolbar Buttons]]
 * [[Create a Remote Configuration]]
+
+### Class Hierarchy
+* [[Ev34j Mindstorm Object Summary]]
+* [Javadocs](http://docs.ev34j.com)
