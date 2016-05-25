@@ -1,6 +1,6 @@
 ## Create an Intellij Remote Configuration for debugging
 
-1. Click on **Run** --> **Edit Configurations...***
+1. Click on **Run** --> **Edit Configurations...**
 
 2. Click on **+** and add a **Remote** configuration.
 
