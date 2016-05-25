@@ -8,5 +8,5 @@
 * [[Ev34j Mindstorm Object Summary]]
 * [Javadocs](http://docs.ev34j.com)
 
-**IntelliJ Customization**
+**IntelliJ Setup**
 * [[Add Intellij External Tools]]
