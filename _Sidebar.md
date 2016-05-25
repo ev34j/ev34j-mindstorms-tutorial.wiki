@@ -9,5 +9,6 @@
 * [Javadocs](http://docs.ev34j.com)
 
 ### IntelliJ Setup
-* [[Add Intellij External Tools]]
+* [[Add External Tools]]
 * [[Add Toolbar Buttons]]
+* [[Create a Remote Configuration]]
