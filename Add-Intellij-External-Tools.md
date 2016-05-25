@@ -10,8 +10,8 @@
 
 Check all the boxes and enter these values:
 
-| Field                  | Value              |
-|:---------------------- |:-------------------|
+| Field                  | Value                     |
+|:---------------------- |:--------------------------|
 | **Name**               | Build and copy jar to EV3 |
 | **Program**            | make                      |
 | **Parameters**         | build scp                 |
@@ -36,8 +36,8 @@ Check all the boxes and enter these values:
 
 Check all the boxes and enter these values:
 
-| Field                  | Value              |
-|:---------------------- |:-------------------|
+| Field                  | Value                 |
+|:---------------------- |:----------------------|
 | **Name**               | Debug program on EV3  |
 | **Program**            | make                  |
 | **Parameters**         | debug                 |
