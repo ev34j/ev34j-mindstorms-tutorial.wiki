@@ -14,6 +14,12 @@ not currently available from the Software Update Server. This usually means you 
 the latest version installed. You can also get the command line tools from the
 [Apple developer website](https://developer.apple.com/downloads/index.action).
 
+## Java
+
+Download and install Java7 from Oracle.
+Click on "Accept License Agreement" and download the Java SE Development Kit 7u79: 
+[jdk-7u79-macosx-x64.dmg](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html)
+
 ## IntelliJ IDE
 Download and install the 
 [Community edition of the IntelliJ IDE](https://www.jetbrains.com/idea/). You can
