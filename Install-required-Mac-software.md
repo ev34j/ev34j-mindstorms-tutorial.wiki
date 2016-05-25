@@ -16,9 +16,9 @@ the latest version installed. You can also get the command line tools from the
 
 ## Java
 
-Download and install Java7 from Oracle.
+Download and install [Java7 from Oracle](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html).
 Click on "Accept License Agreement" and download the Java SE Development Kit 7u79: 
-[jdk-7u79-macosx-x64.dmg](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html)
+jdk-7u79-macosx-x64.dmg
 
 ## IntelliJ IDE
 Download and install the 
