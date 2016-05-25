@@ -3,3 +3,7 @@
 * [[Create a bootable image for the EV3]]
 * [[Establish a network connection]]
 * [[Install required EV3 software]]
+
+**Objects**
+* [[Ev34j Mindstorm Object Summary]]
+* [Javadocs](http://docs.ev34j.com)
