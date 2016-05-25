@@ -10,3 +10,4 @@
 
 ### IntelliJ Setup
 * [[Add Intellij External Tools]]
+* [[Add Toolbar Buttons]]
