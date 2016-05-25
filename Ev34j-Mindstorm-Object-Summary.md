@@ -37,4 +37,4 @@
 
 ### Time
 * [Timer](http://ev34j.github.io/ev34j/index.html?com/ev34j/mindstorm/utils/Timer.html)
-* [Wait](http://ev34j.github.io/ev34j/index.html?com/ev34j/mindstorm/utils/Wait)
+* [Wait](http://ev34j.github.io/ev34j/index.html?com/ev34j/mindstorm/utils/Wait.html)
