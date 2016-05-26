@@ -12,3 +12,6 @@
 ### Class Hierarchy
 * [[Ev34j Mindstorm Object Summary]]
 * [Javadocs](http://docs.ev34j.com)
+
+### Misc
+* [[FAQS]]
