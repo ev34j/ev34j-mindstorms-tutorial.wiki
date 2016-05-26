@@ -1,6 +1,6 @@
 ## FAQS
 
-* What is a *make: *** [scp] Error 6* error message?
+* What is a **make: *** [scp] Error 6** error message?
 
 If you see the error below, you need to first ssh into the EV3.
 After successfully logging in, exit and then try the *scp* make target again.
