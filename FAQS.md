@@ -1,4 +1,4 @@
-## FAQS
+## ev34j-mindstrorm FAQ
 
 * How do I fix a "**make: *** [scp] Error 6**" error message?
 
