@@ -23,9 +23,9 @@
 
 | Item                           | Icon                                                    |
 |:------------------------------ |:------------------------------------------------------- |
-| **Build and copy jar to EV3**  | ./ev34j-mindstorm-tutorial/etc/icons/build-and-copy.png |
-| **Run program on EV3**         | ./ev34j-mindstorm-tutorial/etc/icons/run-program.png    |
-| **Debug program on EV3**       | ./ev34j-mindstorm-tutorial/etc/icons/debug-program.png  |
+| Build and copy jar to EV3      | ./ev34j-mindstorm-tutorial/etc/icons/build-and-copy.png |
+| Run program on EV3             | ./ev34j-mindstorm-tutorial/etc/icons/run-program.png    |
+| Debug program on EV3           | ./ev34j-mindstorm-tutorial/etc/icons/debug-program.png  |
 
 
 After adding all the toolbar items, the toolbar should look like this:
