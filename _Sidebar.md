@@ -14,4 +14,4 @@
 * [Javadocs](http://docs.ev34j.com)
 
 ### Misc
-* [[FAQS]]
+* [[FAQ]]
