@@ -12,10 +12,10 @@ Check all the boxes and enter these values:
 
 | Field                  | Value                     |
 |:---------------------- |:--------------------------|
-| **Name**               | Build and copy jar to EV3 |
-| **Program**            | make                      |
-| **Parameters**         | build scp                 |
-| **Working directory**  | $ProjectFileDir$          |
+| Name                   | Build and copy jar to EV3 |
+| Program                | make                      |
+| Parameters             | build scp                 |
+| Working directory      | $ProjectFileDir$          |
 
 ![](https://dl.dropboxusercontent.com/u/481551/ev34j-mindstorm-tutorial/build-and-copy.png)
 
@@ -25,10 +25,10 @@ Check all the boxes and enter these values:
 
 | Field                  | Value              |
 |:---------------------- |:-------------------|
-| **Name**               | Run program on EV3 |
-| **Program**            | make               |
-| **Parameters**         | run                |
-| **Working directory**  | $ProjectFileDir$   |
+| Name                   | Run program on EV3 |
+| Program                | make               |
+| Parameters             | run                |
+| Working directory      | $ProjectFileDir$   |
 
 ![](https://dl.dropboxusercontent.com/u/481551/ev34j-mindstorm-tutorial/run-program.png)
 
@@ -38,10 +38,10 @@ Check all the boxes and enter these values:
 
 | Field                  | Value                 |
 |:---------------------- |:----------------------|
-| **Name**               | Debug program on EV3  |
-| **Program**            | make                  |
-| **Parameters**         | debug                 |
-| **Working directory**  | $ProjectFileDir$      |
+| Name                   | Debug program on EV3  |
+| Program                | make                  |
+| Parameters             | debug                 |
+| Working directory      | $ProjectFileDir$      |
 
 ![](https://dl.dropboxusercontent.com/u/481551/ev34j-mindstorm-tutorial/debug-program.png)
 
