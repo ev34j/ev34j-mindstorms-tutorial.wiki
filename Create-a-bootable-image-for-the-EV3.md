@@ -2,7 +2,7 @@ Refer to the [ev3dev instructions](http://www.ev3dev.org/docs/getting-started/) 
 
 ## Download the latest ev3dev image file
 
-[Download](https://github.com/ev3dev/ev3dev/releases) the latest ev3dev image .zip file for the EV3: 
+Download the [latest ev3dev image](https://github.com/ev3dev/ev3dev/releases) for the EV3: 
 [ev3dev-jessie-2015-12-30.img.zip](https://github.com/ev3dev/ev3dev/releases/download/ev3dev-jessie-2015-12-30/ev3-ev3dev-jessie-2015-12-30.img.zip) 
 
 Make sure the file you download has an **ev3-** prefix in the name. After the file is downloaded, OSX will unzip the file and
