@@ -1,15 +1,12 @@
 ## Insert a Wi-Fi dongle
 
-  Sadly, the *only* wi-fi dongle that works with the native EV3 firmware is the bulky
-[NETGEAR N150 Wi-Fi USB Adapter (WNA1100)](http://www.amazon.com/NETGEAR-N150-Wi-Fi-Adapter-WNA1100/dp/B0036R9XRU).
-The [ev3dev](http://www.ev3dev.org) distro supports the NETGEAR N150, but it also works with smaller dongles, e.g.,
-the [Edimax EW-7811Un](http://www.amazon.com/Edimax-EW-7811Un-150Mbps-Raspberry-Supports/dp/B003MTTJOY).
-Thus, if you are content using Bluetooth for connectivity in the native mode and Wi-Fi in the 
-[ev3dev](http://www.ev3dev.org)
-mode, then get the smaller dongle. If you want Wi-Fi support in both modes, then you should get the NETGEAR N150.
+As of the [*V10.8H* EV3 firmware](http://www.lego.com/en-us/mindstorms/mindstormservices/firmware-download-page?assetid={90384455-611A-4258-BC6D-90CEA9CD5108})
+update, the EV3 has native support for the compact 
+[Edimax EW-7811Un](http://www.amazon.com/Edimax-EW-7811Un-150Mbps-Raspberry-Supports/dp/B003MTTJOY) dongle.
+You can also use the bulky [NETGEAR N150 Wi-Fi USB Adapter (WNA1100)](http://www.amazon.com/NETGEAR-N150-Wi-Fi-Adapter-WNA1100/dp/B0036R9XRU). The [ev3dev](http://www.ev3dev.org) distro supports both of them.
 
 Please note: the [NETGEAR G54/N150] (http://www.amazon.com/dp/B004VDR37K/ref=twister_B00F4PTSKY) 
-does not work with either mode.
+does not work with either.
 
 Insert a Wi-Fi dongle in the EV3. Navigate to **Wireless and Networks** in Brickman and then click on **Wi-Fi**, **Powered** and then **Start Scan**.  Choose an SID, click on **Connect** and enter your password
 
@@ -38,4 +35,3 @@ If you see an *Unknown host* error message, turn off Wi-Fi on your Mac and then 
 $ ping ev3dev
 ping: cannot resolve ev3dev: Unknown host
 ```
-
