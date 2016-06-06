@@ -5,7 +5,7 @@ update, the EV3 has native support for the compact
 [Edimax EW-7811Un](http://www.amazon.com/Edimax-EW-7811Un-150Mbps-Raspberry-Supports/dp/B003MTTJOY) dongle.
 You can also use the bulky [NETGEAR N150 Wi-Fi USB Adapter (WNA1100)](http://www.amazon.com/NETGEAR-N150-Wi-Fi-Adapter-WNA1100/dp/B0036R9XRU). The [ev3dev](http://www.ev3dev.org) distro supports both of them.
 
-Please note: the [NETGEAR G54/N150] (http://www.amazon.com/dp/B004VDR37K/ref=twister_B00F4PTSKY) 
+**Please note:** the [NETGEAR G54/N150] (http://www.amazon.com/dp/B004VDR37K/ref=twister_B00F4PTSKY) 
 does not work with either.
 
 Insert a Wi-Fi dongle in the EV3. Navigate to **Wireless and Networks** in Brickman and then click on **Wi-Fi**, **Powered** and then **Start Scan**.  Choose an SID, click on **Connect** and enter your password
