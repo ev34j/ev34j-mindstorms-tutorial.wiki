@@ -40,8 +40,12 @@ robot@ev3dev:~$ uname -ar
 Linux ev3dev 4.4.9-11-ev3dev-ev3 #1 PREEMPT Sun May 8 00:58:56 CDT 2016 armv5tejl GNU/Linux
 ```
 
-## Install Java7
+## Install Java
+
+Install Java 7 with:
 
 ```bash
 robot@ev3dev:~$ sudo apt-get install default-jre
 ```
+
+If you want to install Java 8, follow the instructions [here](http://tecadmin.net/install-java-8-on-debian/#)
