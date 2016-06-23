@@ -1,17 +1,19 @@
 ## Add Toolbar buttons to build, copy, run and debug programs
 
-1. Open the Preferences panel and click on **Appearance & Behavior** --> **Menus and Toolbars**
+1. Go to the main menu and make sure that View --> Toolbar is checked
+
+2. Open the Preferences panel and click on **Appearance & Behavior** --> **Menus and Toolbars**
 ![](https://dl.dropboxusercontent.com/u/481551/ev34j-mindstorm-tutorial/menus-and-toolbars.png)
 
-2. Double-click on **Main Toolbar** and scroll to the bottom of the Toolbar items
+3. Double-click on **Main Toolbar** and scroll to the bottom of the Toolbar items
 
-3. Click on the last item and then click on the **Add Separator** button
+4. Click on the last item and then click on the **Add Separator** button
 
-4. Click on the newly-added separator
+5. Click on the newly-added separator
 
-5. Click on the **Add After...** button 
+6. Click on the **Add After...** button 
 
-6. Double-click on **External Tools** --> **External Tools** 
+7. Double-click on **External Tools** --> **External Tools** 
 
 ![](https://dl.dropboxusercontent.com/u/481551/ev34j-mindstorm-tutorial/choose-actions-to-add.png)
 
